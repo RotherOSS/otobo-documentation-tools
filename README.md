@@ -22,11 +22,11 @@ root> docker exec -it otobo_doc_helper bash
 
 ### Write The Documentation
 
-You can find a documentation template in the `contents` folder of this repository. It contains instructions on how to write OTOBO Documentation.
+You can find a documentation template in the `content` folder of this repository. It contains instructions on how to write OTOBO Documentation.
 
 ### Build The Documentation
 
-- replace the documentation template in the `contents` folder with your documentation
+- replace the documentation template in the `content` folder with your documentation
 
 - in the container, call `build_documentation.sh`
 
